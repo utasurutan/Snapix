@@ -35,10 +35,11 @@ Event badges and IDs are usually static, disposable, and forgettable. We wanted 
 ## Design & Hardware Architecture
 
 ### Full 3D Assembly & Render
-! -
+![Assembly](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-12-01%20222232.png?raw=true)
 
 ### PCB Layout
-! -
+![PCB Layout](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-11-30%20215720.png?raw=true)
+![3D View](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-11-30%20215750.png?raw=true)
 
 ### Schematic
 The electronic schematic is divided into four sheets, covering the main components and their connections.
