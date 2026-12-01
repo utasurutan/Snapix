@@ -18,7 +18,7 @@ Snapix is a dynamic digital ID with a built-in camera that turns live photos int
 4. **Edit:** You can change your display name, profile picture and also the color of the ID background!
 
 **Why we made it**  
-Event badges and IDs are usually static, disposable, and forgettable. We wanted to build something that's a wearable hardware that's playful, unique, and a form of self-expression!
+Event badges and IDs are usually static, disposable, and forgettable. We wanted to build something that's a wearable hardware that's playful, unique, and a form of self-expression! Well it is inspired by Github tech conference badge and maayyybee a little bit of cyberpunk here and there
 
 ---
 
