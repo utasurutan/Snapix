@@ -1,0 +1,38 @@
+﻿Ref Designator,Qty Needed,Description,Package,Value,Top/Bottom,Kategori,Nama Produk / Listing,URL,URL Note / Min. Buy,Status Match,Sourcing,Unit Price (Rp),Min. Order Qty,Subtotal Needed (Rp),Est. Checkout (Rp)
+,1,Board,Board,PCB Custom,,PCB & Fabrikasi,Custom PCB Board (Belum ada link),-,Fabrikasi PCB (JLCPCB / lokal),Belum Ada Link,To Buy,0,1,0,0
+"C1, C2, C18, C19",4,Kapasitor keramik,805,10uF,Top,Pasif (Kapasitor),10uF ±10% 10V X7R 0805 MLCC Samsung CL21B106KPQNNNE,https://bit.ly/4zKnlKK,qty 4 = Rp9.360,Sesuai,To Buy,2340,1,9360,9360
+"C3, C7, C10, C14, C15, C16, C17, C20",8,Kapasitor keramik,603,100nF,Top,Pasif (Kapasitor),Kapasitor 0603 100nF SMD,https://bit.ly/4C6SOZ1,qty 8 = Rp3.200,Sesuai,To Buy,400,1,3200,3200
+"C4, C5, C8, C11, C12, C13",6,Kapasitor keramik,603,1uF,Top,Pasif (Kapasitor),Capacitor 1uF 0603 SMD,https://bit.ly/3XvTBmt,qty 6 = Rp6.000,Sesuai,To Buy,1000,1,6000,6000
+"C6, C9",2,Kapasitor keramik,805,22uF,Top,Pasif (Kapasitor),22uF ±10% 16V X5R 0805 MLCC Samsung CL21A226KOQNNNE,https://bit.ly/4eGnwhK,qty 2 = Rp2.800,Sesuai,To Buy,1400,1,2800,2800
+D1,1,LED,LED0603,MERAH,Top,Dioda & LED,LED 0603 Merah (still don't know / belum pilih link),-,Belum ada link toko,Belum Ada Link,To Buy,0,1,0,0
+"D2, D4",2,LED,LED0603,HIJAU,Top,Dioda & LED,LED 0603 Hijau (still don't know / belum pilih link),-,Belum ada link toko,Belum Ada Link,To Buy,0,1,0,0
+D3,1,Dioda Schottky,SMA,SS14,Top,Dioda & LED,10PCS SS14 1A 40V Diode Schottky SMA DO-214AC,https://tk.tokopedia.com/ZSpn2n9yA/,pack of 10 pcs (Rp2.000/pack),Sesuai,To Buy,200,10,200,2000
+J1,1,USB-C receptacle 16 pin (HRO TYPE-C-31-M-12),USB-C-16P,USB-C 16P,Top,Konektor,Konektor Socket Type C 5A Female USB 3.1 16 Pin / 6 Pin SMD [ALFA],https://bit.ly/4jngwsE,Pilih varian 16 Pin saat checkout,Mendekati (Cek Varian),To Buy,3875,1,3875,3875
+J2,1,Konektor baterai JST-PH 2 pin,JST-PH2,BATERAI LIPO 1S,Top,Konektor,Konektor baterai JST-PH 2 pin (Belum ada di list),-,Belum ada di list link,Belum Ada Link,To Buy,0,1,0,0
+J3,1,Konektor FPC 24 pin untuk OV2640,FPC24-0.5,OV2640 FPC 24P,Top,Modul & Display,OV2640 Camera Module Fisheye Wide-angle Lens 24PIN 0.5mm Pitch,https://tk.tokopedia.com/ZSpnLHjwa/,Modul kamera OV2640 24-pin (belum termasuk soket FPC terpisah),Mendekati (Modul Kamera),To Buy,194000,1,194000,194000
+J4,1,Header modul TFT SPI 14 pin (pin sentuh tidak dipakai),HDR1X14,TFT 2.8in ILI9341,Top,Modul & Display,TFT LCD 2.8 inch SPI ILI9341 14 pin (Opsi 1 - Utama),https://tk.tokopedia.com/ZSpnRvGbc/,Opsi 2 (Touchscreen): https://bit.ly/48YVgnb (Rp174.591),Sesuai,To Buy,102200,1,102200,102200
+J5,1,Slot microSD push-push,MICROSD-PP,MICROSD PUSH-PUSH,Top,Konektor,Micro SD Connector Push Push 8P SMT Right Angle,https://bit.ly/4zUEPnU,Cek footprint PCB vs pinout 8P,Mendekati (Cek Footprint),To Buy,45400,1,45400,45400
+"Q1, Q3",2,"P-MOSFET SOT-23 (G=1, S=2, D=3)",SOT23,AO3401,Top,Semikonduktor & IC,AO3401A 30V 4A P-Channel MOSFET SOT-23 Alpha & Omega,https://tk.tokopedia.com/ZSpnjy1s1/,"minimal buy: 8 pcs (@Rp4.132,5)",Sesuai,To Buy,4132.5,8,8265,33060
+Q4,1,"N-MOSFET SOT-23 (G=1, S=2, D=3)",SOT23,2N7002,Top,Semikonduktor & IC,2N7002 60V 300mA N-Channel MOSFET 72K SOT-23,https://tk.tokopedia.com/ZSpnjNqjR/,minimal buy: 20 pcs (@Rp4.450),Sesuai,To Buy,4450,20,4450,89000
+"R1, R2",2,Resistor,603,5.1k,Top,Pasif (Resistor),Resistor 5K1 0603 SMD 1% 5.1K Ohm,https://bit.ly/4fBzKZj,qty 2 = Rp2.000,Sesuai,To Buy,1000,1,2000,2000
+R3,1,Resistor,603,3.3k,Top,Pasif (Resistor),3.3kΩ 0603 ±1% 100mW SMD Thick Film Resistor (332),https://bit.ly/4j3bNLv,estimasi harga satuan ~Rp100?,Sesuai,To Buy,100,1,100,100
+"R4, R5, R7",3,Resistor,603,1k,Top,Pasif (Resistor),Resistor SMD 0603 1KΩ ±1% - Per Pc,https://tk.tokopedia.com/ZSpn6CFYm/,Rp550 x 3 = Rp1.650,Sesuai,To Buy,550,1,1650,1650
+R6,1,Resistor,603,100R,Top,Pasif (Resistor),10pcs Chip resistor smd 101 100R 5% 0603,https://tk.tokopedia.com/ZSpn67haK/,"pack of 10 pcs (Rp3.800/pack), min buy 4 pack",Sesuai,To Buy,380,40,380,15200
+"R8, R10, R11, R18",4,Resistor,603,100k,Top,Pasif (Resistor),10pcs Chip resistor smd 104 100K 5% 0603,https://tk.tokopedia.com/ZSpnMB9H3/,pack of 10 pcs (Rp3.800/pack),Sesuai,To Buy,380,10,1520,3800
+R9,1,Resistor,603,2.2k,Top,Pasif (Resistor),10pcs Chip resistor smd 222 2K2 5% 0603,https://tk.tokopedia.com/ZSpnMPUaR/,"pack of 10 pcs (Rp3.800/pack), min buy 4 pack",Sesuai,To Buy,380,40,380,15200
+"R12, R13, R14, R17, R19, R20, R21, R22, R23",9,Resistor,603,10k,Top,Pasif (Resistor),10pcs Chip resistor smd 103 10K 5% 0603,https://tk.tokopedia.com/ZSpnMVrjB/,"pack of 10 pcs (Rp3.800/pack), min buy 4 pack",Sesuai,To Buy,380,40,3420,15200
+"R15, R16",2,Resistor,603,4.7k,Top,Pasif (Resistor),10pcs Chip resistor smd 472 4K7 5% 0603,https://tk.tokopedia.com/ZSpnrMRcj/,"pack of 10 pcs (Rp3.800/pack), min buy 4 pack",Sesuai,To Buy,380,40,760,15200
+SW1,1,Saklar geser SPDT,MSK12C02,MSK-12C02,Top,Switch & Tombol,Switch Slide SPDT 100mA 12V SMD Right Angle MSK12C02-HB2.0,https://tk.tokopedia.com/ZSpnj4NdD/,min buy: 5 pcs (Alt: https://tk.tokopedia.com/ZSpnMokfM/ Rp18k min 10),Sesuai,To Buy,10705,5,10705,53525
+SW2,1,Tombol taktil,TACT6X6,TOMBOL A,Top,Switch & Tombol,Tombol taktil TACT6X6 (Belum ada di list),-,Belum ada di list link,Belum Ada Link,To Buy,0,1,0,0
+SW3,1,Tombol taktil,TACT6X6,TOMBOL B,Top,Switch & Tombol,Tombol taktil TACT6X6 (Belum ada di list),-,Belum ada di list link,Belum Ada Link,To Buy,0,1,0,0
+SW4,1,Tombol taktil,TACT6X6,TOMBOL C,Top,Switch & Tombol,Tombol taktil TACT6X6 (Belum ada di list),-,Belum ada di list link,Belum Ada Link,To Buy,0,1,0,0
+SW5,1,Tombol taktil,TACT6X6,RESET,Top,Switch & Tombol,Tombol taktil TACT6X6 (Belum ada di list),-,Belum ada di list link,Belum Ada Link,To Buy,0,1,0,0
+U1,1,Charger LiPo 1S 4.2 V,SOP8-EP,TP4056,Top,Semikonduktor & IC,ES (5pcs) IC CHARGER IC TC4056 TP4056N TP4056 LiIon 1A,https://shopee.co.id/ES-(-5pcs)-IC-CHARGER-IC-TC4056-TP4056N-TP4056-4056-LiIon-baterai-charger-1A-i.6251520.21973771128,pack of 5 pcs (Rp10.000/pack),Sesuai,To Buy,2000,5,2000,10000
+U2,1,Proteksi baterai Li-ion,SOT23-6,DW01A,Top,Semikonduktor & IC,DW01 Lithium-ion/Polymer Battery Management DW01A SOT-23-6,https://shopee.co.id/DW01-Lithium-ion-Polymer-Battery-Management-DW01A-SOT-23-6-JSMSEMI-ORIGINAL-i.9011098.28364349302,harga satuan Rp110,Sesuai,To Buy,110,1,110,110
+U3,1,"Dual N-MOSFET, drain bersama",TSSOP8,FS8205A,Top,Semikonduktor & IC,FS8205A Dual N-Ch Mosfet TSSOP-8 SMD,https://tk.tokopedia.com/ZSpnjuvQB/,minimal buy: 2 pcs (@Rp6.000),Sesuai,To Buy,6000,2,6000,12000
+U4,1,LDO 3.3 V 1 A,SOT23-5,TLV75733PDBV,Top,Semikonduktor & IC,TLV75733PDBV LDO 3.3V 1A SOT23-5 (Belum ada link; item #27/#28 XC6206 3.3V hanya 200mA),-,Perlu LDO 1A untuk ESP32-S3 + LCD + Kamera,Belum Ada Link,To Buy,0,1,0,0
+U5,1,"ESP32-S3, 16 MB flash, 8 MB PSRAM oktal",ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N16R8,Top,MCU Utama,ESP32-S3-WROOM-1-N16R8,https://tk.tokopedia.com/ZSpnRnpaG/,qty 1 = Rp95.000,Sesuai,To Buy,95000,1,95000,95000
+U6,1,"LDO 200 mA SOT-23 (VSS=1, VOUT=2, VIN=3)",SOT23,XC6206P282MR,Top,Semikonduktor & IC,XC6206P332MR 3.3V (662K) SOT-23 (Substitusi sementara - BOM butuh 2.8V P282MR),https://tk.tokopedia.com/ZSpnhyC2t/,Link 3.3V (662K); BOM asli 2.8V (AVDD Kamera),Mendekati (Beda Tegangan),To Buy,1600,1,1600,1600
+U7,1,"LDO 200 mA SOT-23 (VSS=1, VOUT=2, VIN=3)",SOT23,XC6206P122MR,Top,Semikonduktor & IC,XC6206P332MR 3.3V (662K) SOT-23 (Substitusi sementara - BOM butuh 1.2V P122MR),https://tk.tokopedia.com/ZSpnh7LsF/,Link 3.3V (662K); BOM asli 1.2V (DVDD Kamera),Mendekati (Beda Tegangan),To Buy,1600,1,1600,1600
+TOTAL ESTIMASI BIAYA,,,,,,,,,,,,,,506975,733080
+TOTAL BELANJA,,,,,,,,,,,,,,506975,733080
