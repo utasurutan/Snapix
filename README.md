@@ -37,6 +37,8 @@ Event badges and IDs are usually static, disposable, and forgettable. We wanted 
 ### Full 3D Assembly & Render
 ![Assembly](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-12-01%20222232.png?raw=true)
 
+The link to the Onshape design can be accessed [here](https://cad.onshape.com/documents/ecb49a981f33c22cea3a93fc/w/1104aceee9ea131c549c8c56/e/3fa483328ad9d83cda32659d?renderMode=0&uiState=6b0ee9995ba1f554cba93605)
+
 ### PCB Layout
 ![PCB Layout](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-11-30%20215720.png?raw=true)
 ![3D View](https://github.com/utasurutan/Snapix/blob/main/Assets/Schematic/Screenshot%202026-11-30%20215750.png?raw=true)
